@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sourish Balaji Ramakrishnan</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --glass-bg: rgba(255,255,255,0.12);
+      --glass-border: rgba(255,255,255,0.25);
+      --text-main: #ffffff;
+      --text-sub: #d7dcff;
+      --accent: #9bb2ff;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: Inter, sans-serif;
+      background: radial-gradient(circle at top left, #1f2b6d, #0b0f2a 65%);
+      color: var(--text-main);
+      overflow-x: hidden;
+    }
+
+    .blob {
+      position: fixed;
+      width: 420px;
+      height: 420px;
+      background: linear-gradient(135deg, #8aa9ff, #5f6cff);
+      opacity: 0.25;
+      filter: blur(120px);
+      z-index: -1;
+    }
+    .blob.one { top: -120px; left: -120px; }
+    .blob.two { bottom: -120px; right: -120px; }
+
+    main {
+      max-width: 1100px;
+      margin: auto;
+      padding: 4rem 1.5rem;
+    }
+
+    .glass {
+      background: var(--glass-bg);
+      border: 1px solid var(--glass-border);
+      backdrop-filter: blur(18px);
+      border-radius: 22px;
+      padding: 2.5rem;
+      margin-bottom: 2.5rem;
+      box-shadow: 0 25px 60px rgba(0,0,0,0.35);
+      transform: translateY(30px);
+      opacity: 0;
+      transition: all 0.8s ease;
+    }
+
+    .glass.show {
+      transform: translateY(0);
+      opacity: 1;
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: 1fr 1.2fr;
+      gap: 2.5rem;
+      align-items: center;
+    }
+
+    .hero img {
+      width: 100%;
+      border-radius: 18px;
+      border: 1px solid var(--glass-border);
+    }
+
+    h1 { font-size: 2.8rem; margin-bottom: 0.4rem; }
+    h2 { font-size: 1.6rem; margin-bottom: 1rem; }
+    h3 { font-size: 1.15rem; margin-top: 1.2rem; color: var(--accent); }
+
+    p, li {
+      color: var(--text-sub);
+      line-height: 1.65;
+      margin-bottom: 0.6rem;
+    }
+
+    ul { list-style: none; }
+
+    .tagline {
+      font-size: 1.1rem;
+      margin-bottom: 1.4rem;
+    }
+
+    .contact a {
+      color: var(--accent);
+      margin-right: 1.2rem;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    footer {
+      text-align: center;
+      color: #aab0ff;
+      margin-top: 3rem;
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 900px) {
+      .hero { grid-template-columns: 1fr; }
+      h1 { font-size: 2.2rem; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="blob one"></div>
+<div class="blob two"></div>
+
+<main>
+
+  <div class="glass hero">
+    <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALgAAADfCAYAAABFwhklAAAABHNCSVQICAgIfA..." alt="Sourish Balaji">
+    <div>
+      <h1>Sourish Balaji Ramakrishnan</h1>
+      <p class="tagline">Mathematics · Research · Aspiring Aerospace Engineer</p>
+      <p>
+        I work at the intersection of mathematical theory, engineering systems,
+        and creative problem-solving, with the goal of contributing to aerospace
+        engineering through deep mathematical foundations.
+      </p>
+    </div>
+  </div>
+
+  <section class="glass">
+    <h2>About Me</h2>
+    <p>
+      I am a Grade 10 student from India focused on mathematics, research, and engineering.
+      My journey began with Olympiad-level problem solving and has evolved into
+      original research in numerical analysis, interpolation, and graph theory.
+    </p>
+  </section>
+
+  <section class="glass">
+    <h2>Awards & Distinctions</h2>
+
+    <h3>Mathematics & Research</h3>
+    <ul>
+      <li>National First Rank – AMTI NMTC (125,000+ participants)</li>
+      <li>Selected for INMO</li>
+      <li>RAM Training Program Scholar</li>
+      <li>RMO–INMO Camp Participant</li>
+      <li>IOQM Distinction</li>
+      <li>Youngest Contributor – AIMER</li>
+    </ul>
+
+    <h3>Engineering & Innovation</h3>
+    <ul>
+      <li>Distinction Holder – IIT Madras, Fundamentals of Aerospace</li>
+      <li>Finalist – IIT Bombay Techfest Science Fair</li>
+      <li>Finalist – Shiv Nadar University ProjectX</li>
+    </ul>
+
+    <h3>Leadership & Creativity</h3>
+    <ul>
+      <li>School Valedictorian</li>
+      <li>Winner – Rashtriya e-Pustakalya National Story Writing</li>
+      <li>Winner – Yuva Legacy Award (TN Summit)</li>
+      <li>Winner & Best Debater – Oratoria ’25</li>
+    </ul>
+  </section>
+
+  <section class="glass contact">
+    <h2>Contact</h2>
+    <a href="mailto:sourish.balaji@gmail.com">Email</a>
+    <a href="https://www.linkedin.com/in/s-b-r/" target="_blank">LinkedIn</a>
+    <a href="https://www.youtube.com/@mechtaromada271" target="_blank">YouTube</a>
+  </section>
+
+  <footer>© 2026 · Sourish Balaji Ramakrishnan</footer>
+
+</main>
+
+<script>
+  const cards = document.querySelectorAll('.glass');
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(e => e.isIntersecting && e.target.classList.add('show'));
+  }, { threshold: 0.15 });
+
+  cards.forEach(c => observer.observe(c));
+</script>
+
+</body>
+</html>
+
